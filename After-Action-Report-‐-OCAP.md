@@ -6,7 +6,7 @@ Maps need to be manually uploaded to it for them to show up. This is something y
 
 At the end of the mission, you can save the AAR using the standard mission complete feature in Zeus or manually save using the script command on server side below. This option can be found in the Zeus module browser under "Development Tools" > "Execute Code" 
 
-'["OPFOR Wins. Their enemies suffered heavy losses!"] call ocap_fnc_exportData;'
+`["OPFOR Wins. Their enemies suffered heavy losses!"] call ocap_fnc_exportData;`
 
 Or if you want to save the recording with a custom tag you can filter out in the recording selection menu on the AAR (Keep in mind east here just shows the winning side of the mission. Likely just set it to whatever the player side is.)
 
