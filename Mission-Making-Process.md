@@ -11,7 +11,7 @@ To ensure that all of our different mission makers are running Sunday sessions w
 
 4. Mission has now passed QA Testing. Mission can now be [booked into the schedule](https://github.com/SP-TonyB/Mission-Maker-Wiki/wiki/Booking-an-Mission-Into-the-Schedule) in #op-schedule
 
-5. Mission is **server tested** to highlight any issues that may arise when it is running on our dedicated server
+5. Mission is [server tested](https://github.com/SP-TonyB/Mission-Maker-Wiki/wiki/Server-Testing) to highlight any issues that may arise when it is running on our dedicated server
 
 6. Op Annoucement is made - Generally this is done on the Monday before your booked slot, but there is leeway within reason on this.
 
