@@ -4,7 +4,7 @@
 
 # Directory
 
-###[ The mission Making Process]()
+### [ The mission Making Process](https://github.com/SP-TonyB/Mission-Maker-Wiki/wiki/The-Mission-Making-Process)
 ### [Modpack information and rules for mission makers](https://github.com/SP-TonyB/Mission-Maker-Wiki/wiki/Modpack-Information-and-Rules)
 ### [Mission Maker Checklist](https://github.com/SP-TonyB/Mission-Maker-Wiki/wiki/Mission-Maker-Checklist)
 
