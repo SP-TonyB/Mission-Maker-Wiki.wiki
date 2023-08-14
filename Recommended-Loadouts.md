@@ -1,4 +1,4 @@
-Below is a list of standard gear that we have found works well for our players. These options are open to modification if it suits your mission within reason, for example if the players are intended to scavenge supplies.
+Below is a list of standard gear that we have found works well for our players. These options are open to modification if it suits your mission within reason, for example if the players are intended to scavenge supplies, or in a Vietnam op, where most players will not have Radios
 
 ## Standard infantry Gear
 ### Basic Medical Kit (Everyone) - This should all fit in the uniform
@@ -60,7 +60,7 @@ Wirecutter
 Defusal Kit
 Toolkit
 M152 or M57 Firing Device
-2+ M112 Demolition Blocks; nornal or 4x for heavier demo (Use the RHS options, they weigh less
+2+ M112 Demolition Blocks; normal or 4x for heavier demo (Use the RHS options, they weigh less
 ```
 
 
