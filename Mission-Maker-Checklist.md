@@ -8,7 +8,7 @@ This checklist is intended to assist you with making sure all settings are corre
 
 INDFOR Alignment towards BLUFOR AND REDFOR
 
-## ATTRIBUTES - MULTIPLAYER
+## Attributes - Multiplayer
 
 ### Type
 
