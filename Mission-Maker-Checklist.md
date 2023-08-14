@@ -99,7 +99,7 @@ Exceptions are:
 * Squad leaders have @Callsign after his role description, for example "Squad Leader@THOR".
 * Loadouts are checked through.
 * [DLC dependencies are checked](https://community.bistudio.com/wiki/Arma_3:_DLC_Restrictions)
-Not all Scarlet Pigs players own the APEX DLC and only a minority owns CONTACT, thus it
+Not all Scarlet Pigs players own the various DLC's thus it
 is recommended to include equipment from these DLCs for player use sparingly or not at all.
 ## Player vehicles and supplies:
 * Logistics have enough space for full resupplies. Might require tweaking the attributes.
