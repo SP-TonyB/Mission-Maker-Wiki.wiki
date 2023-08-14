@@ -15,7 +15,7 @@ To ensure that all of our different mission makers are running Sunday sessions w
 
 6. Op Announcement is made in _#op-announcements_ - Generally this is done on the Monday before your booked slot, but there is leeway within reason on this. [You should add sign up reactions using the bot command](https://github.com/SP-TonyB/Mission-Maker-Wiki/wiki/Mission-Schedule)
 
-7. Role assignments are posted in _#op-announcements_ - This is expected on the Saturday before your booked slot. Be prepared to move players or roles around if they raise concerns. [The bot command can give you this data](https://github.com/SP-TonyB/Mission-Maker-Wiki/wiki/Mission-Schedule)
+7. Role assignments are posted in _#op-announcements_ - This is expected on the Saturday before your booked slot. Be prepared to move players or roles around if they raise concerns. [The discord bot can give you this data](https://github.com/SP-TonyB/Mission-Maker-Wiki/wiki/Mission-Schedule)
 
 8. Day of your mission - Post timestamped reminders of when command brief and normal join time is a few hours before start time in _#op-announcements_ . Generally command brief is 30 minutes before start time, normal join 15 minutes before. You can generate local timestamps to use in your post [here](https://sesh.fyi/timestamp/)
 
