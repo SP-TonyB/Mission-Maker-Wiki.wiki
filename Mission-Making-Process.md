@@ -20,3 +20,7 @@ To ensure that all of our different mission makers are running Sunday sessions w
 8. Day of your mission - Post timestamped reminders of when command brief and normal join time is a few hours before start time in _#op-announcements_ . Generally command brief is 30 minutes before start time, normal join 15 minutes before. You can generate local timestamps to use in your post [here](https://sesh.fyi/timestamp/)
 
 9. Ping a @ServerOps around an hour before mission start time and they will boot the server for you - this will give you time to log in yourself and do any required Zeus work before the first players join.
+
+10. At mission end, you will receive feedback from players, making notes of this feedback is very helpful for correcting issues in your next mission.
+ 
+11. At mission end you must run the [AAR](https://github.com/SP-TonyB/Mission-Maker-Wiki/wiki/After-Action-Report-%E2%80%90-OCAP) for the mission before leaving the server
