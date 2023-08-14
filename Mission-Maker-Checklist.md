@@ -5,7 +5,7 @@ This checklist is intended to assist you with making sure all settings are corre
 # Editor Settings
 
 ## Attributes - General 
-*I NDFOR Alignment towards BLUFOR AND REDFOR
+* INDFOR Alignment towards BLUFOR AND REDFOR is set correctly for your scenario
 
 ## Attributes - Environment
 * Time is right for the setting, expect the mission to be up for ~40 minutes before start and
