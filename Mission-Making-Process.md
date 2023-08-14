@@ -9,7 +9,7 @@ To ensure that all of our different mission makers are running Sunday sessions w
 
 3. QA tester reuploads the mission to the _#qa-files_ channel. Mission Maker looks at required and suggested changes, speaking with QA Tester if required to clarify or for additional information on QA comments.
 
-4. Mission has now passed QA Testing. Mission can now be [booked into the schedule](https://github.com/SP-TonyB/Mission-Maker-Wiki/wiki/Booking-an-Mission-Into-the-Schedule) in #op-schedule
+4. Mission has now passed QA Testing. Mission can now be [booked into the schedule](https://github.com/SP-TonyB/Mission-Maker-Wiki/wiki/Booking-an-Mission-Into-the-Schedule) in _#op-schedule_
 
 5. Mission is [server tested](https://github.com/SP-TonyB/Mission-Maker-Wiki/wiki/Server-Testing) to highlight any issues that may arise when it is running on our dedicated server
 
