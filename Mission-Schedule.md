@@ -5,12 +5,12 @@ With the new bot mission makers can now add their ops to the schedule themselves
 These cannot be used in DMs
 
 The command to add an op to the schedule is 
-> /reservesunday 
+`/reservesunday`
 
 and takes two arguments. One for the mission name and one for the author name. Please remember to use tab to autocomplete the arguments after the command. Should show up as small boxes you can write in.
 
 The command to edit an op on the schedule is 
-> /editsunday 
+`/editsunday`
 
 and takes no arguments. It should give you some prompts automatically when you run it.
 
