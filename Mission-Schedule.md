@@ -23,7 +23,7 @@ The command to easily and quickly add roles written about in your announcement a
 The command to get reactions and signups in a nice and easily digestible way is like above but instead pressing "Get signups". Then it'll generate an excel sheet for you after some seconds. This will soon also include the training tags of the people that signed up next to their names.
 
 # DLC info
-This can be useful to make sure a player with a specific DLC locked role (for example, using the spectrum device from Contact). For results from the DLC poll, click [here](https://docs.google.com/spreadsheets/d/e/2PACX-1vQYrmXaRK5P-FatQKhgiy6SEmyTX2sqSBvBxKg5Oz-hTYZMgeh8fFqgRD__mdSn5gC-3LqVC3u02WFJ/pubchart?oid=653336303&format=interactive) It should dynamically update every hour with the new responses.
+This can be useful to make sure a player with a specific DLC locked role (for example, using the spectrum device from Contact). For results from the DLC poll, click [here](https://docs.google.com/spreadsheets/d/e/2PACX-1vQYrmXaRK5P-FatQKhgiy6SEmyTX2sqSBvBxKg5Oz-hTYZMgeh8fFqgRD__mdSn5gC-3LqVC3u02WFJ/pubchart?oid=653336303&format=interactive). It should dynamically update every hour with the new responses.
 
 
 # Removing a Mission from the Schedule
