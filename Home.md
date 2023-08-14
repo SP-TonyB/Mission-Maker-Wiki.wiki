@@ -10,8 +10,9 @@
 ### [Mission Maker Checklist](https://github.com/SP-TonyB/Mission-Maker-Wiki/wiki/Mission-Maker-Checklist)
 
 ## Helpful information
-### [After Action Report]()
+### [Using the Mission Schedule](https://github.com/SP-TonyB/Mission-Maker-Wiki/wiki/Mission-Schedule)
+### [After Action Report](https://github.com/SP-TonyB/Mission-Maker-Wiki/wiki/After-Action-Report-%E2%80%90-OCAP)
 ### [Standard Naming Schemes]()
-### [Floffel's Anti Air Tips]()
+### [Floffel's Anti Air Tips](https://github.com/SP-TonyB/Mission-Maker-Wiki/wiki/misc)
 
 
