@@ -2,6 +2,27 @@
 
 This checklist is intended to assist you with making sure all settings are correct before you send a mission for QA Testing. This makes the process much easier for the QA Tester and will prevent many issues that they will be checking for.
 
+# File Name
+
+The file name is standardised and provides several points of information separated by underscores. Construct the filename according to the examples below.
+
+| Information | Example |
+| --- | --- |
+| 3 letter name tag of the mission maker (give yourself a unique one if it's your first mission with us) | MAD, NUB, FLO |
+| ONLY CAMPAIGNS: Campaign number, mission number | c01_m01  |
+| Side, faction (use BLUF, RED, GRE)  | BLU_NATO  |
+| Era: (35 =2035; 2k =2000s; 90 =1990s; 80 =1980s etc.) | 2K
+| Mission Name | OP_Last_Light |
+| Revision number, starting with Rev0 for the initial version | Rev0; Rev1 |
+
+this would result in:
+
+MAD_c01_m01_BLU_NATO_2K_OP_Light_Light_rev0
+
+When QA has been done, it will be returned to you as follows:
+
+MAD_c01_m01_BLU_NATO_2K_OP_Light_Light_rev0_QA_NUB
+
 # Editor Settings
 
 ## Attributes - General 
@@ -75,7 +96,7 @@ Exceptions are:
 * Playable enabled.
 * Check traits (medic, engineer) both under Unit Traits and ACE Options.
 * Role descriptions are accurate.
-* Squad leaders have @Callsign after his role description
+* Squad leaders have @Callsign after his role description, for example "Squad Leader@THOR".
 * Loadouts are checked through.
 * [DLC dependencies are checked](https://community.bistudio.com/wiki/Arma_3:_DLC_Restrictions)
 Not all Scarlet Pigs players own the APEX DLC and only a minority owns CONTACT, thus it
@@ -84,8 +105,10 @@ is recommended to include equipment from these DLCs for player use sparingly or 
 * Logistics have enough space for full resupplies. Might require tweaking the attributes.
 * Attached assets have logistics to refuel, rearm and repair them.
 * Enough supplies are provided.
+* Check if supply boxes can be carried or dragged - If not reduce weight of their inventory.
 * The mission maker's vision for how reinserts and rearms are available and to be used is
 presented.
+
 
 # Systems
 * Modules are synced.
