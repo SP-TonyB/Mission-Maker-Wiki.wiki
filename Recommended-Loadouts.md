@@ -60,7 +60,7 @@ Wirecutter
 Defusal Kit
 Toolkit
 M152 or M57 Firing Device
-2+ M112 Demolition Blocks; nornal or 4x for heavier demo (Use the RHS options, they weight about half of the vanilla options
+2+ M112 Demolition Blocks; nornal or 4x for heavier demo (Use the RHS options, they weigh less
 ```
 
 
