@@ -73,6 +73,7 @@ component.
 *Use Fog sparingly and with great care, as it can cause massive FPS loss for players. Recommend not setting it at more than 10%.
 ```
 ### Attributes - Multiplayer
+
 Under ATTRIBUTES in the menu bar, hit Multiplayer. Apply the following options:
 
 **Type**
@@ -101,7 +102,7 @@ mission.
 ```
 * Revive Mode: Disabled.
 ```
-## Attributes - Performance
+### Attributes - Performance
 Under ATTRIBUTES in the menu bar, hit Performance. Apply the following options:
 
 **Garbage Collection**:
