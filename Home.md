@@ -1,3 +1,7 @@
+# Welcome to the Scarlet Pigs Mission Making Wiki!
+
+<img width="700" alt="pig" src="https://github.com/SP-TonyB/Mission-Maker-Wiki/assets/142238210/1d1edd9f-8062-4cb2-a4d2-49662df37b48">
+
 # Modpack Rules
 
 # Regarding Regular Sunday OPs
