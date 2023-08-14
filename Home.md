@@ -6,7 +6,7 @@
 ## Creating a Mission 
 ### [ The Mission Making Process](https://github.com/SP-TonyB/Mission-Maker-Wiki/wiki/The-Mission-Making-Process)
 ### [Modpack Information and Rules for Mission Makers](https://github.com/SP-TonyB/Mission-Maker-Wiki/wiki/Modpack-Information-and-Rules)
-### [The Mission Maker's Handbook]()
+### [The Mission Maker's Handbook - WIP]()
 ### [Mission Maker Checklist](https://github.com/SP-TonyB/Mission-Maker-Wiki/wiki/Mission-Maker-Checklist)
 
 ## Helpful information
