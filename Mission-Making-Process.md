@@ -13,10 +13,10 @@ To ensure that all of our different mission makers are running Sunday sessions w
 
 5. Mission is [server tested](https://github.com/SP-TonyB/Mission-Maker-Wiki/wiki/Server-Testing) to highlight any issues that may arise when it is running on our dedicated server
 
-6. Op Annoucement is made in _#op-annoucements_ - Generally this is done on the Monday before your booked slot, but there is leeway within reason on this.
+6. Op Announcement is made in _#op-announcements_ - Generally this is done on the Monday before your booked slot, but there is leeway within reason on this.
 
-7. Role assignments are posted in _#op-annoucements_ - This is expected on the Saturday before your booked slot. Be prepared to move players or roles around if they raise concerns.
+7. Role assignments are posted in _#op-announcements_ - This is expected on the Saturday before your booked slot. Be prepared to move players or roles around if they raise concerns.
 
-8. Day of your mission - Post timestamped reminders of when command brief and normal join time is a few hours before start time in _#op-annoucements_ . Generally command brief is 30 minutes before start time, normal join 15 minutes before. You can generate local timestamps to use in your post [here](https://sesh.fyi/timestamp/)
+8. Day of your mission - Post timestamped reminders of when command brief and normal join time is a few hours before start time in _#op-announcements_ . Generally command brief is 30 minutes before start time, normal join 15 minutes before. You can generate local timestamps to use in your post [here](https://sesh.fyi/timestamp/)
 
 9. Ping a @ServerOps around an hour before mission start time and they will boot the server for you - this will give you time to log in yourself and do any required Zeus work before the first players join.
