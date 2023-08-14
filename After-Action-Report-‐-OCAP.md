@@ -10,5 +10,5 @@ At the end of the mission, you can save the AAR using the standard mission compl
 
 Or if you want to save the recording with a custom tag you can filter out in the recording selection menu on the AAR (Keep in mind east here just shows the winning side of the mission. Likely just set it to whatever the player side is.)
 
-[east, "OPFOR Wins. Their enemies suffered heavy losses!", "TAG_HERE"] call ocap_fnc_exportData;
+`[east, "OPFOR Wins. Their enemies suffered heavy losses!", "TAG_HERE"] call ocap_fnc_exportData;`
 
