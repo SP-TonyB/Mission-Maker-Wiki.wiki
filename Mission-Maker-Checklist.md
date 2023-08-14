@@ -5,91 +5,85 @@ This checklist is intended to assist you with making sure all settings are corre
 # Editor Settings
 
 ## Attributes - General 
-INDFOR Alignment towards BLUFOR AND REDFOR
+*INDFOR Alignment towards BLUFOR AND REDFOR
 
 ## Attributes - Environment
-Time is right for the setting, expect the mission to be up for ~40 minutes before start and
+*Time is right for the setting, expect the mission to be up for ~40 minutes before start and
 therefore make sure that a night op does not get too light and a daytime op not too dark
 (unless planned)
-
-Fog is not too thick.
+*Fog is not too thick.
 
 ## Attributes - Multiplayer
 
 ### Type
-
-Game Type: Zeus
-
-Min Players: 0
-
-Max Players: Set equal to player slots.
+*Game Type: Zeus
+* Min Players: 0
+* Max Players: Set equal to player slots.
 
 ### Lobby
-Summary.
-
-Uncheck "Enable AI".
+* Summary.
+* "Enable AI" is unchecked
 
 ### Respawn
-Works
+* Works
 
 ### Revive
-Revive Mode: Disabled
+* Revive Mode: Disabled
 
 ## Attributes - Performance
-
 ### Garbage Collection
-Enabled and changed to working settings.
+* Enabled and changed to working settings.
 
 ### Dynamic Simulation
-Enabled and set to appropriate settings.
-“Is moving” set to 1x.
+* Enabled and set to appropriate settings.
+* “Is moving” set to 1x.
 
 ## Preferences
-Binarize New Scenario Files unchecked.
+* Binarize New Scenario Files unchecked.
 
 # Mission Modules
-
 ## Zeus Entity
-Game Master module with #adminLogged, and a Game Master module with mission maker's Steam UID.
+* Game Master module with #adminLogged, and a Game Master module with mission maker's Steam UID.
 
 ## Headless Client Modules
-One playable headless client module is present, with the correct variable name hc
+* One playable headless client module is present, with the correct variable name hc
 ##Respawn Position(s)
-
-Respawn positions for players and vehicle assets are present and work.
+* Respawn positions for players and vehicle assets are present and work.
 
 ## Optional - Cover Map
-Cover map module defines the AO.
+* Cover map module defines the AO.
 
 # Object and unit attributes
 ## Props
-Correct damage and simulation settings are used for props. Targets to be neutralized from
+* Correct damage and simulation settings are used for props. Targets to be neutralized from
 afar, flags and other objects that move and need to be seen moving from outside the
 dynamic simulation area are the only props that are to have normal simulation modes. The
 rest should be either dynamic simulation or disabled simulation depending on the prop.
 
-##Units
+## Units
 Dynamic simulation should be enabled for all AI units.
 Exceptions are:
-Units synced to Show/Hide modules. Only the group leader may be synced to the module.
-Artillery that is always active.
-Long-range SAM + Radar that are always active.
-Air assets
-3.3 Player units:
-Playable enabled.
-Check traits (medic, engineer) both under Unit Traits and ACE Options.
-Role descriptions are accurate.
-Squad leaders have @Callsign after his role description
-Loadouts are checked through.
-24
-DLC dependencies are checked:
-https://community.bistudio.com/wiki/Arma_3:_DLC_Restrictions
+* Units synced to Show/Hide modules. Only the group leader may be synced to the module.
+
+* Artillery that is always active.
+
+* Long-range SAM + Radar that are always active.
+
+* Air assets
+
+## Player units:
+* Playable enabled.
+* Check traits (medic, engineer) both under Unit Traits and ACE Options.
+* Role descriptions are accurate.
+* Squad leaders have @Callsign after his role description
+* Loadouts are checked through.
+* [DLC dependencies are checked](https://community.bistudio.com/wiki/Arma_3:_DLC_Restrictions)
 Not all Scarlet Pigs players own the APEX DLC and only a minority owns CONTACT, thus it
 is recommended to include equipment from these DLCs for player use sparingly or not at all.
-3.4 Player vehicles and supplies:
-Logi has enough space for full resupplies. Might require tweaking the attributes.
-Attached assets have logistics to refuel, rearm and repair them.
-Enough supplies are provided.
-The mission maker's vision for how reinserts and rearms are available and to be used is
+## Player vehicles and supplies:
+* Logistics have enough space for full resupplies. Might require tweaking the attributes.
+* Attached assets have logistics to refuel, rearm and repair them.
+* Enough supplies are provided.
+* The mission maker's vision for how reinserts and rearms are available and to be used is
 presented.
 
