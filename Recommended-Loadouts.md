@@ -63,6 +63,7 @@ M152 or M57 Firing Device
 2+ M112 Demolition Blocks; normal or 4x for heavier demo (Use the RHS options, they weigh less
 ```
 
-
+# Real Military Loadouts
+[This Site](https://www.battleorder.org/military-organization) can give you information on what many real militaries were using in various eras. While some people will appreciate the accuracy of using real gear - remember that fun of the players always comes first, so be ready to modify them for our use. 
 
 
