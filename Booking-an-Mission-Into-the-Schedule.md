@@ -20,6 +20,6 @@ The command to get reactions and signups in a nice and easily digestible way is 
 This can be useful to make sure a player with a specific DLC locked role (for example, using the spectrum device from Contact). For results from the DLC poll, consult the link below. It should dynamically update every hour with the new responses.
 https://docs.google.com/spreadsheets/d/e/2PACX-1vQYrmXaRK5P-FatQKhgiy6SEmyTX2sqSBvBxKg5Oz-hTYZMgeh8fFqgRD__mdSn5gC-3LqVC3u02WFJ/pubchart?oid=653336303&format=interactive
 
-#Removing a Mission from the Schedule
+# Removing a Mission from the Schedule
 
 If, for any reason, you are unable to run a mission on your chosen week, let people know in _#mission-makers# as soon as possible, so that we can find another mission to fill the gap, or can reshuffle slots to suit everyone. Currently there is no command to remove a mission from the schedule, so you will need Ridder to do so for you.
