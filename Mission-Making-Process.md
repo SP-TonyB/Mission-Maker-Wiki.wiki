@@ -5,18 +5,18 @@ To ensure that all of our different mission makers are running Sunday sessions w
 
 1. Mission Maker creates the mission on their local machine, making sure to refer to the [Mission Maker Checklist](https://github.com/SP-TonyB/Mission-Maker-Wiki/wiki/Mission-Maker-Checklist) before submission for QA.
 
-2. Mission is submitted for QA in the #qa-files channel. QA tester will look through the mission and leave comments on the mission highlighting any potential issues.
+2. Mission is submitted for QA in the _#qa-files_ channel. QA tester will look through the mission and leave comments on the mission highlighting any potential issues.
 
-3. QA tester reuploads the mission to the #qa-files channel. Mission Maker looks at required and suggested changes, speaking with QA Tester if required to clarify or for additional information on QA comments.
+3. QA tester reuploads the mission to the _#qa-files_ channel. Mission Maker looks at required and suggested changes, speaking with QA Tester if required to clarify or for additional information on QA comments.
 
 4. Mission has now passed QA Testing. Mission can now be [booked into the schedule](https://github.com/SP-TonyB/Mission-Maker-Wiki/wiki/Booking-an-Mission-Into-the-Schedule) in #op-schedule
 
 5. Mission is [server tested](https://github.com/SP-TonyB/Mission-Maker-Wiki/wiki/Server-Testing) to highlight any issues that may arise when it is running on our dedicated server
 
-6. Op Annoucement is made - Generally this is done on the Monday before your booked slot, but there is leeway within reason on this.
+6. Op Annoucement is made in _#op-annoucements_ - Generally this is done on the Monday before your booked slot, but there is leeway within reason on this.
 
-7. Role assignments are posted - This is expected on the Saturday before your booked slot. Be prepared to move players or roles around if they raise concerns.
+7. Role assignments are posted in _#op-annoucements_ - This is expected on the Saturday before your booked slot. Be prepared to move players or roles around if they raise concerns.
 
-8. Day of your mission - Post timestamped reminders of when command brief and normal join time is a few hours before start time. Generally command brief is 30 minutes before start time, normal join 15 minutes before. You can generate local timestamps to use in your post [here](https://sesh.fyi/timestamp/)
+8. Day of your mission - Post timestamped reminders of when command brief and normal join time is a few hours before start time in _#op-annoucements_ . Generally command brief is 30 minutes before start time, normal join 15 minutes before. You can generate local timestamps to use in your post [here](https://sesh.fyi/timestamp/)
 
 9. Ping a @ServerOps around an hour before mission start time and they will boot the server for you - this will give you time to log in yourself and do any required Zeus work before the first players join.
