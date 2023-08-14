@@ -24,7 +24,7 @@ Entrenching Tool
 1 MicroDAGR (Depending on era/mission intent
 ```
 
-### Leadership Kit
+## Leadership Kit
 ```
 Long range radio
 Map Tools
