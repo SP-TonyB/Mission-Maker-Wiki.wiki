@@ -3,7 +3,7 @@
 To ensure that all of our different mission makers are running Sunday sessions which will be up to standard for our playerbase, the QA Testers will look at the mission and assist the mission maker in finding things that could detract from the experience. Below is an overview of the Mission Making Process from start to finish.
 
 
-1. Mission Maker creates the mission on their local machine, making sure to refer to the **Mission Maker Checklist** before submission for QA.
+1. Mission Maker creates the mission on their local machine, making sure to refer to the [Mission Maker Checklist](https://github.com/SP-TonyB/Mission-Maker-Wiki/wiki/Mission-Maker-Checklist) before submission for QA.
 
 2. Mission is submitted for QA in the #qa-files channel. QA tester will look through the mission and leave comments on the mission highlighting any potential issues.
 
