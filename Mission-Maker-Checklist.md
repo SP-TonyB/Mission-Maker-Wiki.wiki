@@ -125,4 +125,4 @@ planned splits of the player force.
 * Statics are in positions which are not too mean or unrealistic. Neither are they going to fall over.
 
 # Script files
-* Any script files intended to be included as part of the mission are placed in the correct MPMissions folder - A list of useful scripts can be found [here]()
+* Any script files intended to be included as part of the mission are placed in the correct MPMissions folder - A list of useful scripts can be found [here-WIP]()
