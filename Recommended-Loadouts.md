@@ -1,4 +1,4 @@
-Below is a list of standard gear that we have found works well for our players. These options are open to modification if it suits your mission within reason, for example if the players are intended to scavenge supplies, or in a Vietnam op, where most players will not have Radios
+Below is a list of standard gear that we have found works well for our players. These options are open to modification if it suits your mission within reason, for example if the players are intended to scavenge supplies, or in a Vietnam op, where most players will not have radios
 
 ## Standard infantry Gear
 ### Basic Medical Kit (Everyone) - This should all fit in the uniform
