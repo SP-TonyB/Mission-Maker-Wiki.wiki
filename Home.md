@@ -24,13 +24,13 @@ If a Mission Maker wishes to make a custom experience for the players and use di
 * Campaigns should have 1 mission per month minimum, but no more than 1 per 2 weeks (for variety and to give the opportunity to attend OPs to those unable to attend or not enjoying the concept). In general, the Campaign should be finished within 3 months of the 1st mission. If there are issues or extenuating circumstances, talk to an Unit Organizer.
 
 # Floffel's Anti-Air Tips
-some stuff regarding AA in general for missions that I picked up mostly from testing during my last op and the tests me and kain did prior to yesterday's OP.
+Some stuff regarding AA in general for missions that I picked up mostly from testing during my last op and the tests me and kain did prior to yesterday's OP.
 
-if you have littlebirds or other helis that needs to be relatively close to the target to engage (poor or no optics) or at least can't lase for themselves (littlebird can, but only with co pilot). Then placing a lot of iglas / strelas and AA vics using projectile weapons are great and balanced. Iglas are perhaps a little too good to be spammed but strelas can be spammed to give the pilots plenty of oh-shit moments that they realistically can dodge.
+If you have littlebirds or other helis that needs to be relatively close to the target to engage (poor or no optics) or at least can't lase for themselves (littlebird can, but only with co pilot). Then placing a lot of iglas / strelas and AA vics using projectile weapons are great and balanced. Iglas are perhaps a little too good to be spammed but strelas can be spammed to give the pilots plenty of oh-shit moments that they realistically can dodge.
 
 This is for close range, but for long range capable Helis that have good optics for the gunner you kinda need some vic with radar for them to engage over a few km, and remember to not have those with dynamic simulation as they will likely be engaged outside of the normal ranges. The radar vics (and maybe radar structures) should then give the location of the heli to the nearby infantry by LAMBS automatically, which will help iglas/strelas a bit as well.
 
-you can also max out spotting range stat of the infantry using Iglas/strela and if you don't want vics in the area maybe manually feed them the location of the heli by script when it gets within a few km and is in LOS. This could also be used for regular AA vics if you want a more rapid response, and probably should be used if the vic does not have radar.
+You can also max out spotting range stat of the infantry using Iglas/strela and if you don't want vics in the area maybe manually feed them the location of the heli by script when it gets within a few km and is in LOS. This could also be used for regular AA vics if you want a more rapid response, and probably should be used if the vic does not have radar.
 
-this will not really "fix" the big helis being dominant if left unchecked, but it should make it more dangerous when they do get sent in to a area and not just let them hover 3 km away without any danger. 
+This will not really "fix" the big helis being dominant if left unchecked, but it should make it more dangerous when they do get sent in to a area and not just let them hover 3 km away without any danger. 
 
