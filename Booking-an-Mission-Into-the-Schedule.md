@@ -8,7 +8,7 @@ The command to add an op to the schedule is </reservesunday> and takes two argum
 
 The command to edit an op on the schedule is </editsunday> and takes no arguments. It should give you some prompts automatically when you run it.
 
-# Adding Signup Reactions to YOur Announcement
+# Adding Signup Reactions to Your Announcement
 
 The command to easily and quickly add roles written about in your announcement as reactions is to right click your message, hover over apps, and then press "Add signups".
 
