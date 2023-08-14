@@ -15,7 +15,7 @@ The file name is standardised and provides several points of information separat
 | Mission Name | OP_Last_Light |
 | Revision number, starting with Rev0 for the initial version | Rev0; Rev1 |
 
-this would result in:
+This would result in:
 
 MAD_c01_m01_BLU_NATO_2K_OP_Light_Light_rev0
 
