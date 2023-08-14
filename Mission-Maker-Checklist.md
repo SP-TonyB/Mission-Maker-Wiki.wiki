@@ -87,3 +87,19 @@ is recommended to include equipment from these DLCs for player use sparingly or 
 * The mission maker's vision for how reinserts and rearms are available and to be used is
 presented.
 
+## Systems
+* Modules are synced.
+* Show/hide modules work and are synced correctly.
+* All triggers are tested in a LAN server (to be tested on the actual server too).
+* Not too many triggers are present (50 is our soft cap) due to network and server performance - also consider if you can reduce the frequency with which the trigger checks for activation.
+
+## AI
+* Flashpoints are spaced so that a player between them does not activate both.
+* No more than 100-120 (150 for well optimized maps) AI are active at a time. Account for
+planned splits of the player force.
+* AI have waypoints or are synced to LAMBS modules.
+* Patrol routes work.
+* Statics are in positions which are not too mean or unrealistic. Neither are they going to fall over.
+
+## Script files
+* Any script files intended to be included as part of the mission are placed in the correct MPMissions folder - A list of useful scripts can be found [here]()
