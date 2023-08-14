@@ -9,7 +9,7 @@
 ### [Mission Maker Checklist](https://github.com/SP-TonyB/Mission-Maker-Wiki/wiki/Mission-Maker-Checklist)
 ### [Modpack Information and Rules for Mission Makers](https://github.com/SP-TonyB/Mission-Maker-Wiki/wiki/Modpack-Information-and-Rules)
 
-## Helpful information
+## Helpful Information
 ### [After Action Report](https://github.com/SP-TonyB/Mission-Maker-Wiki/wiki/After-Action-Report-%E2%80%90-OCAP)
 ### [Floffel's Anti Air Tips](https://github.com/SP-TonyB/Mission-Maker-Wiki/wiki/misc)
 ### [Recommended Loadouts](https://github.com/SP-TonyB/Mission-Maker-Wiki/wiki/Recommended-Loadouts)
