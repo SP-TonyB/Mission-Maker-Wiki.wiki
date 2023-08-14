@@ -12,7 +12,7 @@
 ## Helpful information
 ### [Using the Mission Schedule](https://github.com/SP-TonyB/Mission-Maker-Wiki/wiki/Mission-Schedule)
 ### [After Action Report](https://github.com/SP-TonyB/Mission-Maker-Wiki/wiki/After-Action-Report-%E2%80%90-OCAP)
-### [Standard Naming Schemes]()
+### [Standard Naming Schemes - WIP]()
 ### [Floffel's Anti Air Tips](https://github.com/SP-TonyB/Mission-Maker-Wiki/wiki/misc)
 
 
