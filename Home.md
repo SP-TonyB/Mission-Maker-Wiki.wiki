@@ -2,6 +2,7 @@
 
 <img width="700" alt="pig" src="https://github.com/SP-TonyB/Mission-Maker-Wiki/assets/142238210/1d1edd9f-8062-4cb2-a4d2-49662df37b48">
 
+[Modpack information and rules for mission makers]9https://github.com/SP-TonyB/Mission-Maker-Wiki/wiki/Modpack-Information-and-Rules)
 # Modpack Rules
 
 # Regarding Regular Sunday OPs
