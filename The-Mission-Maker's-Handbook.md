@@ -125,7 +125,9 @@ active for infantry by default. Artillery spotters on foot and mortar crews need
 together effectively. To enable it, either double-click on a group or on a unit to open their
 attributes, scroll down to Object: LAMBS Danger.fsm, and enable “Has Radio”.
 
-# Layers
+# Setting Up Your Mission
+
+## Layers
 It is strongly recommended to use layers in the Editor to sort and organize the units and
 props placed in the Editor. Layers are basically folders that can be named and also be set so
 their contents can't be edited (thus preventing accidental deletions) and/or hidden from view.
@@ -154,7 +156,7 @@ resupplies, props (e.g. player base buildings) is recommended.
 between revisions. This can also be placed directly in QA Passes or in a sub-layer
 there.
 
-# Editor settings
+## Editor settings
 ### Attributes - General
 Under ATTRIBUTES in the menu bar, hit Multiplayer. Apply the following options:
 ```
