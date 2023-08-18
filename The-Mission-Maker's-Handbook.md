@@ -10,7 +10,7 @@ For creating missions you need to import the baseline mission making mod preset 
 client-side mods such as JSRS Soundmod are to be loaded to avoid dependencies. If you
 choose to use a mod for mission making that isn't included in the modpack, you need to
 make sure that it doesn't create any dependencies and doesn't have to be installed on the
-server.
+server. See [here](https://github.com/SP-TonyB/Mission-Maker-Wiki/wiki/Modpack-Information-and-Rules) for rules regarding alterations to our standard modpack.
 
 # Eden Vs Zeus
 We allow both missions fully created in Eden and those created on the fly as Zeus (with
@@ -23,6 +23,37 @@ can be avoided while making the mission. If you intend to create the mission as 
 are expected to provide an overview of objectives and your vision of the mission in
 comments.
 
+# Core concepts
+Different core concepts to consider that are present in every mission are the following:
+* Predetermined order of objectives - which is easier to balance but takes away some of the
+creative freedom of planning by Command.
+* Free choice in which objectives are done and which order they are done in (having main
+objectives and optional objectives) - more interesting for Command elements as well as
+replayable.
+* Split or concentrated friendly forces - helps to determine which assets are given and which
+organisatory adaptations need to be taken, if any are needed.
+* Intel based objectives - not all the information is revealed from the start, therefore Command
+elements need to think quickly.
+
+# Objectives/Tasks
+The objectives or tasks define what the players are supposed to do. There are many
+different tasks you could give the players, as well as many different ways to go about making
+sure the tasks and objectives work.
+
+Defining the task can for example be done by a task module, map markers or verbal
+briefings. Being clear in your communication with the players so they know how a task is
+accomplished is important. If the completion of a task module is linked to a specific condition
+it is important to communicate this, just the same as communicating that a map marked task
+is done when x, y and z have been done.
+
+# Special Factors
+One way of keeping missions fresh is by introducing special factors such as night time,
+scripted features, special insertions, changing objectives mid-mission and so on. These
+need to be thought out and they need to be properly weighed out. They can provide
+ambiance, difficulty or just fresh ways of doing things, however they can also deduct from
+the experience in several ways. Things can become too difficult, the game can break,
+confusion can arise around features and so on.
+
 # Flashpoints vs Objectives
 A flashpoint is an area where AI are clustered together, usually in the form of fortifications,
 bases and garrisons, with patrols nearby.
@@ -30,7 +61,7 @@ It is recommended to space out your flashpoints. AI placement areas should be at
 apart (with recommended dynamic simulation settings), preferably much more. This is to
 prevent flashpoints from merging unintentionally, which can turn engagements into slogs and
 possibly activate too many AI at once, and to allow Command room to manoeuvre without
-activating 2 flashpoints at once.
+activating two flashpoints at once.
 
 # AI density
 The following numbers are rather conservative and will work on unoptimized, unfinished
