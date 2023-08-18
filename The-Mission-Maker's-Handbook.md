@@ -23,19 +23,9 @@ can be avoided while making the mission. If you intend to create the mission as 
 are expected to provide an overview of objectives and your vision of the mission in
 comments.
 
-# Core concepts
-Different core concepts to consider that are present in every mission are the following:
-* Predetermined order of objectives - which is easier to balance but takes away some of the
-creative freedom of planning by Command.
-* Free choice in which objectives are done and which order they are done in (having main
-objectives and optional objectives) - more interesting for Command elements as well as
-replayable.
-* Split or concentrated friendly forces - helps to determine which assets are given and which
-organisatory adaptations need to be taken, if any are needed.
-* Intel based objectives - not all the information is revealed from the start, therefore Command
-elements need to think quickly.
+# Core Concepts of Mission Making
 
-# Objectives/Tasks
+## Objectives/Tasks
 The objectives or tasks define what the players are supposed to do. There are many
 different tasks you could give the players, as well as many different ways to go about making
 sure the tasks and objectives work.
@@ -46,7 +36,19 @@ accomplished is important. If the completion of a task module is linked to a spe
 it is important to communicate this, just the same as communicating that a map marked task
 is done when x, y and z have been done.
 
-# Special Factors
+## Layout of Objectives
+
+Different methods to present onjectives to the players include the following:
+* Predetermined order of objectives - which is easier to balance but takes away some of the
+creative freedom of planning by Command.
+* Free choice in which objectives are done and which order they are done in (having main
+objectives and optional objectives) - more interesting for Command elements as well as
+replayable.
+* Split or concentrated friendly forces - helps to determine which assets are given and which
+organisatory adaptations need to be taken, if any are needed.
+* Intel based objectives - not all the information is revealed from the start, therefore Command
+elements need to think quickly.
+## Special Factors
 One way of keeping missions fresh is by introducing special factors such as night time,
 scripted features, special insertions, changing objectives mid-mission and so on. These
 need to be thought out and they need to be properly weighed out. They can provide
@@ -54,7 +56,7 @@ ambiance, difficulty or just fresh ways of doing things, however they can also d
 the experience in several ways. Things can become too difficult, the game can break,
 confusion can arise around features and so on.
 
-# Flashpoints vs Objectives
+## Flashpoints vs Objectives
 A flashpoint is an area where AI are clustered together, usually in the form of fortifications,
 bases and garrisons, with patrols nearby.
 It is recommended to space out your flashpoints. AI placement areas should be at least 2km
@@ -63,7 +65,7 @@ prevent flashpoints from merging unintentionally, which can turn engagements int
 possibly activate too many AI at once, and to allow Command room to manoeuvre without
 activating two flashpoints at once.
 
-# AI density
+## AI density
 The following numbers are rather conservative and will work on unoptimized, unfinished
 maps (e.g. Chernarus 2035). On well-optimized maps the total number of AI can reach 150
 without impacting server performance negatively, but it is advised to stick to the lower
