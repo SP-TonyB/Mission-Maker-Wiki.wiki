@@ -23,6 +23,75 @@ can be avoided while making the mission. If you intend to create the mission as 
 are expected to provide an overview of objectives and your vision of the mission in
 comments.
 
+# Flashpoints vs Objectives
+A flashpoint is an area where AI are clustered together, usually in the form of fortifications,
+bases and garrisons, with patrols nearby.
+It is recommended to space out your flashpoints. AI placement areas should be at least 2km
+apart (with recommended dynamic simulation settings), preferably much more. This is to
+prevent flashpoints from merging unintentionally, which can turn engagements into slogs and
+possibly activate too many AI at once, and to allow Command room to manoeuvre without
+activating 2 flashpoints at once.
+
+# AI density
+The following numbers are rather conservative and will work on unoptimized, unfinished
+maps (e.g. Chernarus 2035). On well-optimized maps the total number of AI can reach 150
+without impacting server performance negatively, but it is advised to stick to the lower
+numbers provided below. When in doubt, ask in _#mission-makers-chat_.
+
+For simple Ops where player units are expected to stick together, keep the total number of
+AI at 100 or less per flashpoint, minus AI that is always active and not hidden (e.g. an air
+patrol, artillery). With QRFs and reinforcements that number should not exceed 120. For
+larger, complex Ops where player units are expected to split up and tackle 2 or more
+flashpoints simultaneously, keep the total number of AI at 100 or less for all flashpoints that
+can be active simultaneously. Again, with QRFs and reinforcements that number should not
+exceed 120.
+
+Objectives are the goals that the players can or need to accomplish. They can be set up
+using Task modules and triggers or by placing markers on the map. A Zeus can create tasks
+and make them succeed or fail on the fly.
+
+# Mission balance
+Balancing an ARMA mission is not always straightforward as there are many factors that
+play into the difficulty of a mission. Some factors the mission maker can directly influence,
+some are more out of your hands (e.g. how well communication between player elements
+works).
+
+## Force Multipliers and Counters
+Force Multipliers are units that greatly increase the firepower of a given side. E.g. MBTs,
+attack helicopters, artillery. Counters are units designed to take out specific targets
+effectively and efficiently. E.g. attack helicopters vs. vehicles in general (depending on
+loadout, vs. MBTs, infantry, and/or helicopters). When used correctly, CAS in players' hands
+can soften enemy resistance and make the infantry's job easier or even manageable at all.
+However, CAS can also turn flashpoints into cakewalks if there are no counters to them to
+begin with. Ideally, CAS needs infantry to disable enemy AA so it can engage targets that
+infantry are vulnerable to (like IFVs and artillery). Finding the right balance is the key.
+## Recon and Intel
+There are several options for the mission maker on how to provide intel to the players, and
+how reliable it is. He can also have the players be responsible for their intel to a large degree
+by providing them with recon units.
+
+Intel can be provided in the form of a briefing document published before the mission is
+played (e.g. as a Google Doc or a PDF), as a briefing document accessible inside the game,
+or verbally during the command briefing by the mission maker.
+
+Recon data can also be provided by the mission maker using pre-placed markers, including
+timestamps or info about reliability/accuracy of the data (e.g. satellite data using thermal
+imagery that is 12 hours old, recon drone data using visual identification only that is up to
+date).
+
+Player recon can likewise be done before the regular mission starts (usually 1-2 hours early),
+and/or during the mission with appropriate equipment. Pre-Op recon runs the risk of
+unintentionally triggering QRFs, this can be mitigated or avoided with special trigger
+conditions. However, the mission maker can also set up QRFs specifically to hunt player
+recon units.
+
+## AI Information Sharing
+An important factor in having AI units work together effectively is in providing them with
+radios for sharing information on player targets, a feature that is provided by LAMBS but isn’t
+active for infantry by default. Artillery spotters on foot and mortar crews need this to work
+together effectively. To enable it, either double-click on a group or on a unit to open their
+attributes, scroll down to Object: LAMBS Danger.fsm, and enable “Has Radio”.
+
 # Layers
 It is strongly recommended to use layers in the Editor to sort and organize the units and
 props placed in the Editor. Layers are basically folders that can be named and also be set so
@@ -174,74 +243,5 @@ copy-paste the latest ACE Settings from #mission-makers-resources. Some settings
 as a mission maker can change, however have a dialogue with the QA team about what you
 are altering.
 * Do the same under the SERVER tab.
-
-# Flashpoints vs Objectives
-A flashpoint is an area where AI are clustered together, usually in the form of fortifications,
-bases and garrisons, with patrols nearby.
-It is recommended to space out your flashpoints. AI placement areas should be at least 2km
-apart (with recommended dynamic simulation settings), preferably much more. This is to
-prevent flashpoints from merging unintentionally, which can turn engagements into slogs and
-possibly activate too many AI at once, and to allow Command room to manoeuvre without
-activating 2 flashpoints at once.
-
-# AI density
-The following numbers are rather conservative and will work on unoptimized, unfinished
-maps (e.g. Chernarus 2035). On well-optimized maps the total number of AI can reach 150
-without impacting server performance negatively, but it is advised to stick to the lower
-numbers provided below. When in doubt, ask in _#mission-makers-chat_.
-
-For simple Ops where player units are expected to stick together, keep the total number of
-AI at 100 or less per flashpoint, minus AI that is always active and not hidden (e.g. an air
-patrol, artillery). With QRFs and reinforcements that number should not exceed 120. For
-larger, complex Ops where player units are expected to split up and tackle 2 or more
-flashpoints simultaneously, keep the total number of AI at 100 or less for all flashpoints that
-can be active simultaneously. Again, with QRFs and reinforcements that number should not
-exceed 120.
-
-Objectives are the goals that the players can or need to accomplish. They can be set up
-using Task modules and triggers or by placing markers on the map. A Zeus can create tasks
-and make them succeed or fail on the fly.
-
-# Mission balance
-Balancing an ARMA mission is not always straightforward as there are many factors that
-play into the difficulty of a mission. Some factors the mission maker can directly influence,
-some are more out of your hands (e.g. how well communication between player elements
-works).
-
-## Force Multipliers and Counters
-Force Multipliers are units that greatly increase the firepower of a given side. E.g. MBTs,
-attack helicopters, artillery. Counters are units designed to take out specific targets
-effectively and efficiently. E.g. attack helicopters vs. vehicles in general (depending on
-loadout, vs. MBTs, infantry, and/or helicopters). When used correctly, CAS in players' hands
-can soften enemy resistance and make the infantry's job easier or even manageable at all.
-However, CAS can also turn flashpoints into cakewalks if there are no counters to them to
-begin with. Ideally, CAS needs infantry to disable enemy AA so it can engage targets that
-infantry are vulnerable to (like IFVs and artillery). Finding the right balance is the key.
-## Recon and Intel
-There are several options for the mission maker on how to provide intel to the players, and
-how reliable it is. He can also have the players be responsible for their intel to a large degree
-by providing them with recon units.
-
-Intel can be provided in the form of a briefing document published before the mission is
-played (e.g. as a Google Doc or a PDF), as a briefing document accessible inside the game,
-or verbally during the command briefing by the mission maker.
-
-Recon data can also be provided by the mission maker using pre-placed markers, including
-timestamps or info about reliability/accuracy of the data (e.g. satellite data using thermal
-imagery that is 12 hours old, recon drone data using visual identification only that is up to
-date).
-
-Player recon can likewise be done before the regular mission starts (usually 1-2 hours early),
-and/or during the mission with appropriate equipment. Pre-Op recon runs the risk of
-unintentionally triggering QRFs, this can be mitigated or avoided with special trigger
-conditions. However, the mission maker can also set up QRFs specifically to hunt player
-recon units.
-
-## AI Information Sharing
-An important factor in having AI units work together effectively is in providing them with
-radios for sharing information on player targets, a feature that is provided by LAMBS but isn’t
-active for infantry by default. Artillery spotters on foot and mortar crews need this to work
-together effectively. To enable it, either double-click on a group or on a unit to open their
-attributes, scroll down to Object: LAMBS Danger.fsm, and enable “Has Radio”.
 
 
