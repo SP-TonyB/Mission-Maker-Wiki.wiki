@@ -157,8 +157,10 @@ between revisions. This can also be placed directly in QA Passes or in a sub-lay
 there.
 
 ## Editor settings
-### Attributes - General
+<details>
+<summary><H3>Attributes - General</H3></summary>
 Under ATTRIBUTES in the menu bar, hit Multiplayer. Apply the following options:
+
 ```
 * Under Presentation give your mission the proper title and mark your authorship. You can set how the INDNFOR
 (Independents) stance towards BLUFOR and REDFOR at the start of the mission with the icons at the bottom.
@@ -167,7 +169,11 @@ Under ATTRIBUTES in the menu bar, hit Multiplayer. Apply the following options:
 
 * Make sure "Binarize Scenario File is UNCHECKED
 ```
-### Attributes - Environment
+
+</details>
+
+<details>
+<summary><h3>Attributes - Environment</h3></summary>
 Under ATTRIBUTES in the menu bar, hit Environment. Apply the following options:
 ```
 *Under Date, set Time. For a daylight mission, leave at least 4 hours of daylight, preferably
@@ -176,7 +182,11 @@ the time you set, or pause time progression in Zeus on startup if dawn/dusk is a
 component.
 *Use Fog sparingly and with great care, as it can cause massive FPS loss for players. Recommend not setting it at more than 10%.
 ```
-### Attributes - Multiplayer
+
+</details>
+
+<details>
+<summary><h3>Attributes - Multiplayer</h3></summary>
 
 Under ATTRIBUTES in the menu bar, hit Multiplayer. Apply the following options:
 
@@ -206,7 +216,10 @@ mission.
 ```
 * Revive Mode: Disabled.
 ```
-### Attributes - Performance
+
+</details>
+<details>
+<summary><h3>Attributes - Performance</h3></summary>
 Under ATTRIBUTES in the menu bar, hit Performance. Apply the following options:
 
 **Garbage Collection**:
@@ -261,15 +274,17 @@ Activation Distance Modifiers
   * Is Moving: Recommend 1x.
   * Limit by View Distance: Checked.
 ```
-
-### Preferences
+</details>
+<details>
+<summary><h3>Preferences</h3></summary>
 
 Under SETTINGS in the menu bar, hit Preferences:
 ```
 Binarize New Scenario Files needs to be unchecked.
 ```
+</details>
 
-### Optional - Addon Options
+## Optional - Addon Options
 
 * Mod setup should be done after importing the settings files. Click Settings in the menu bar,
 then Addon Options.
@@ -278,5 +293,4 @@ copy-paste the latest ACE Settings from #mission-makers-resources. Some settings
 as a mission maker can change, however have a dialogue with the QA team about what you
 are altering.
 * Do the same under the SERVER tab.
-
 
