@@ -36,9 +36,9 @@ accomplished is important. If the completion of a task module is linked to a spe
 it is important to communicate this, just the same as communicating that a map marked task
 is done when x, y and z have been done.
 
-## Layout of Objectives
+## Presentation of Objectives
 
-Different methods to present onjectives to the players include the following:
+Different methods in which you can present your mission objectives to the players include the following:
 * Predetermined order of objectives - which is easier to balance but takes away some of the
 creative freedom of planning by Command.
 * Free choice in which objectives are done and which order they are done in (having main
