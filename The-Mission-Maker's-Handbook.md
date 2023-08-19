@@ -116,7 +116,10 @@ Player recon can likewise be done before the regular mission starts (usually 1-2
 and/or during the mission with appropriate equipment. Pre-Op recon runs the risk of
 unintentionally triggering QRFs, this can be mitigated or avoided with special trigger
 conditions. However, the mission maker can also set up QRFs specifically to hunt player
-recon units.
+recon units. The effectiveness of player recon units on foot can be increased by making them harder to
+spot and be heard by AI. This is done by lowering their Camouflage and Audible coefficients,
+found in their unit attributes.
+
 
 ## AI Information Sharing
 An important factor in having AI units work together effectively is in providing them with
@@ -451,8 +454,3 @@ It is recommended to use variable names for modules and triggers to keep an over
 Keep variable names as short as possible (e.g. use "t" as a prefix for tasks, "tr_" as a prefix
 for triggers, so you'd have "t1" for Task 1 and "tr_t1" for the trigger that sets Task 1 as
 succeeded).
-
-### Player recon attributes
-The effectiveness of player recon units on foot can be increased by making them harder to
-spot and be heard by AI. This is done by lowering their Camouflage and Audible coefficients,
-found in their unit attributes.
