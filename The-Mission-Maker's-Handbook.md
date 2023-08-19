@@ -310,7 +310,7 @@ Add a separate Game Master module for your Steam profile. To do this, copy your 
 UID (found in the URL of your Steam profile) and paste it into the Owner field. Name it
 "Zeus_<your name>".
 If you do not want a physical presence in the game at all, activate Forced Interface.
-## Place Headless Client Modules
+### Place Headless Client Module
 On the right side under Assets, select LOGIC ENTITIES submenu (flag symbol).
 Open the Virtual Entities Subsection at the bottom and place a Headless Client module into
 the world (any place will do).
