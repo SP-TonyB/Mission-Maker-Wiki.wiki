@@ -351,7 +351,7 @@ copies.”
 # Placing units in the Editor
 Place enemy units and give them waypoints or sync their group leaders to LAMBS Danger
 Waypoints modules (found under Assets -> Systems -> Modules -> LAMBS Danger
-Waypoints). Keep the limits mentioned under [AI density]() in mind.
+Waypoints). Keep the limits mentioned under [AI density](https://github.com/SP-TonyB/Mission-Maker-Wiki/wiki/The-Mission-Maker's-Handbook#ai-density) in mind.
 
 Assign variable names where needed (e.g. for officers that need to be captured) and to keep
 an overview. Keep variable names as short as possible, e.g. "o_1", "o_2" for the officers.
