@@ -348,4 +348,111 @@ because at some point the respawn script may fuck up and end in an explosive loo
 then you are fucked. Unless you were smart and pre-un-fucked yourself by placing extra
 copies.”
 
+# Placing units in the Editor
+Place enemy units and give them waypoints or sync their group leaders to LAMBS Danger
+Waypoints modules (found under Assets -> Systems -> Modules -> LAMBS Danger
+Waypoints). Keep the limits mentioned under [AI density]() in mind.
 
+Assign variable names where needed (e.g. for officers that need to be captured) and to keep
+an overview. Keep variable names as short as possible, e.g. "o_1", "o_2" for the officers.
+Use markers. Placing temporary markers for enemy groups/flashpoints is optional but
+recommended, that way you can keep track of how many AI you've placed and how many AI
+slots are left (e.g. for QRF/reinforcements).
+
+**Dynamic simulation should be enabled for all AI units. Exceptions are:**
+* Units synced to Show / Hide modules. (Only the unit leader may be synced to the module.)
+* Artillery that is always active.
+* nLong-range SAM + Radar that are always active.
+* Units exempt from dynamic simulation on purpose, e.g. a far-ranging air patrol over the AO.
+
+**Disable simulation and damage for, or check simple object for:**
+Helipads, campfires, 2D garbage textures, roads, and props that serve as window dressing.
+Enable dynamic simulation and disable damage for:
+Camo nets. (Recommended because they're very fragile.)
+
+**Enable dynamic simulation for:**
+Buildings, vehicles, statics, high sandbags, barriers, barbed wire, razorwire, h-barriers, walls,
+fences, mines, bar gates. This is to prevent AI units from simply moving through these props.
+
+**Optionally:** 
+boxes, crates, low sandbags, barrels.
+Exceptions are buildings that players need to destroy with vehicle weapons or artillery, at a
+greater range than the dynamic simulation setting for Props.
+
+**Disable damage for:**
+Player supply containers - ammo boxes, supply crates and the like. (Recommended
+because seeing your ammo go up in flames due to a collision with a tree is slightly
+frustrating.)
+
+**_It is recommended to place as few props as possible for server performance. If you do place_**
+**_loads of props (including civilians spawned by the Civilian Presence module), you need to_**
+**_lower the number of AI accordingly_**.
+
+## AI skills and sub-skills
+It is recommended to adjust the AI skill for AI groups using the Editor no higher than 0.7 for
+regular units and 0.9 for elite units.
+For changing AI sub-skills, the Aiming shake, Aiming accuracy and Aiming speed values
+may not be changed in any way. All AI aiming/accuracy values are handled by server
+settings.
+
+The other sub-skills are fair game, but it is recommended to raise them no higher than 85%,
+except for Courage which can be maxed and the Fleeing coefficient which can be set to
+minimum (both very useful for achieving aggressive AI behavior).
+As a guideline, it makes sense to have the Spotting sub-skills represent a unit’s
+sensors/optics, thus an OH-6 recon helicopter with an experienced crew could well have
+them both at 100%.
+
+## Modules and Triggers
+Triggers are a powerful tool to make things happen when certain conditions are fulfilled.
+They can be confined to an area, checking for a certain condition, or check if a condition has
+been fulfilled anywhere during the mission. Conditions can range from the predefined
+options in the trigger UI to scripted conditions using Arma’s scripting language. Common
+trigger usages are to designate a given task as succeeded, to activate hidden units using the
+Show / Hide module, and to have AI units react to player action by skipping their current
+waypoint - these examples are further explained below.
+
+Generally, a trigger needs to be synced to a unit (usually the group leader), waypoint, or
+logic entity to have the desired effect. This is done by right-clicking on the trigger, left-clicking
+Sync to, and connecting the blue line that is now drawn between the trigger and the mouse
+cursor to the target by left-clicking on it. Additionally, triggers need to be set to Server Only
+where possible to reduce network load (all triggers in a mission are checked every 0.5
+seconds). Triggers that are intended to directly affect players such as an audible alarm going
+off are an exception to this. Triggers that are no longer needed can also be deleted via script
+by successive triggers to lighten network load.
+
+Skip Waypoint triggers are normally used for units that have a HOLD waypoint followed by
+another waypoint, e.g. a TASK HUNT or a GET IN placed on a vehicle. Unlike other triggers
+they’re used with Set Waypoint Activation (instead of Sync to) directly on the waypoint that is
+to be skipped, and will not work on modules such as Show / Hide.
+
+Tasks need at least two modules for each task: Create Task and Set Task State, and these
+need to be synced. Set Task State needs to be set to Succeeded and synced to a trigger
+that fires when the conditions for the task are fulfilled. Zeused missions don’t require the Set
+Task State module as the Zeus can set the task state on the fly.
+
+Show / Hide modules are a tool that can be used instead of, or in support of, dynamically
+simulated AI, usually for a QRF. The module has two selectable actions: Hide units and
+Show units.
+When set to Hide units and either synced to certain units or a layer containing units
+(explained below), affected units are both invisible and their simulation is paused, saving
+server performance. Should a hidden unit receive damage in any way, that damage will be
+applied once the unit is shown. It is thus recommended to place hidden units so that they
+won’t be run over by vehicles or killed by stray shots. Also, a hidden vehicle’s headlights will
+still be active unless disabled in the vehicle’s attributes, or if it’s manned by setting the
+group’s behavior to Combat or Stealth.
+
+When set to Show units and synced to a trigger, on activation of the trigger the synced units
+will be shown and their simulation started.
+LAMBS modules are an alternative to regular LAMBS waypoints, providing greater
+customization in their attributes. Unlike giving waypoints to a unit, a LAMBS module must be
+synced to a unit’s group leader to be functional, and units cannot be given waypoints and be
+assigned to these modules simultaneously. More information on LAMBS.
+It is recommended to use variable names for modules and triggers to keep an overview.
+Keep variable names as short as possible (e.g. use "t" as a prefix for tasks, "tr_" as a prefix
+for triggers, so you'd have "t1" for Task 1 and "tr_t1" for the trigger that sets Task 1 as
+succeeded).
+
+### Player recon attributes
+The effectiveness of player recon units on foot can be increased by making them harder to
+spot and be heard by AI. This is done by lowering their Camouflage and Audible coefficients,
+found in their unit attributes.
