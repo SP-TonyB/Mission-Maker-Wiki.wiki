@@ -362,27 +362,27 @@ Use markers. Placing temporary markers for enemy groups/flashpoints is optional 
 recommended, that way you can keep track of how many AI you've placed and how many AI
 slots are left (e.g. for QRF/reinforcements).
 
-**Dynamic simulation should be enabled for all AI units. Exceptions are:**
+### Dynamic simulation should be enabled for all AI units. Exceptions are:
 * Units synced to Show / Hide modules. (Only the unit leader may be synced to the module.)
 * Artillery that is always active.
 * nLong-range SAM + Radar that are always active.
 * Units exempt from dynamic simulation on purpose, e.g. a far-ranging air patrol over the AO.
 
-**Disable simulation and damage for, or check simple object for:**
+### Disable simulation and damage for, or check simple object for:
 Helipads, campfires, 2D garbage textures, roads, and props that serve as window dressing.
 Enable dynamic simulation and disable damage for:
 Camo nets. (Recommended because they're very fragile.)
 
-**Enable dynamic simulation for:**
+### Enable dynamic simulation for:
 Buildings, vehicles, statics, high sandbags, barriers, barbed wire, razorwire, h-barriers, walls,
 fences, mines, bar gates. This is to prevent AI units from simply moving through these props.
 
-**Optionally:** 
+### Optionally:
 boxes, crates, low sandbags, barrels.
 Exceptions are buildings that players need to destroy with vehicle weapons or artillery, at a
 greater range than the dynamic simulation setting for Props.
 
-**Disable damage for:**
+### Disable damage
 Player supply containers - ammo boxes, supply crates and the like. (Recommended
 because seeing your ammo go up in flames due to a collision with a tree is slightly
 frustrating.)
