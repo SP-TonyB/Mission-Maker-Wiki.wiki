@@ -65,7 +65,7 @@ prevent flashpoints from merging unintentionally, which can turn engagements int
 possibly activate too many AI at once, and to allow Command room to manoeuvre without
 activating two flashpoints at once.
 
-## AI density
+## AI Density
 The following numbers are rather conservative and will work on unoptimized, unfinished
 maps (e.g. Chernarus 2035). On well-optimized maps the total number of AI can reach 150
 without impacting server performance negatively, but it is advised to stick to the lower
@@ -351,7 +351,7 @@ copies.”
 # Placing units in the Editor
 Place enemy units and give them waypoints or sync their group leaders to LAMBS Danger
 Waypoints modules (found under Assets -> Systems -> Modules -> LAMBS Danger
-Waypoints). Keep the limits mentioned under [AI density](https://github.com/SP-TonyB/Mission-Maker-Wiki/wiki/The-Mission-Maker's-Handbook#ai-density) in mind.
+Waypoints). Keep the limits mentioned under [AI Density](https://github.com/SP-TonyB/Mission-Maker-Wiki/wiki/The-Mission-Maker's-Handbook#ai-density) in mind.
 
 Assign variable names where needed (e.g. for officers that need to be captured) and to keep
 an overview. Keep variable names as short as possible, e.g. "o_1", "o_2" for the officers.
