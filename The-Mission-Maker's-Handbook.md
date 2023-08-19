@@ -294,3 +294,58 @@ as a mission maker can change, however have a dialogue with the QA team about wh
 are altering.
 * Do the same under the SERVER tab.
 
+## Mission Modules
+### Place Zeus Entity
+On the right side under Assets, make sure you are in the F5 mode (Systems) and then
+select the MODULES submenu (gear wheel symbol)
+Open the Zeus Subsection at the bottom and place a Game Master module into the world
+(any place will do).
+
+Double-click on placed module to open its details, under Owner (NOT NAME!) add
+"#adminLogged" to enable the admin to enter Zeus mode. That way an admin can assist or
+replace you if something goes wrong (e.g. an Internet outage, TFAR Zeus bug).
+Select "All addons (including unofficial ones)" to enable access to everything included in the
+modpack.
+Add a separate Game Master module for your Steam profile. To do this, copy your Steam
+UID (found in the URL of your Steam profile) and paste it into the Owner field. Name it
+"Zeus_<your name>".
+If you do not want a physical presence in the game at all, activate Forced Interface.
+## Place Headless Client Modules
+On the right side under Assets, select LOGIC ENTITIES submenu (flag symbol).
+Open the Virtual Entities Subsection at the bottom and place a Headless Client module into
+the world (any place will do).
+Double-click on placed module to open its details, under Variable Name enter "hc" and check
+Playable.
+
+### Respawn Position(s)
+On the right side under Assets, make sure you are in the F5 mode (Systems) and then
+select the MODULES submenu (Gearwheel Symbol).
+Open the Multiplayer Subsection and place a Respawn Position where you want
+respawns to happen.
+Double-click on the placed module to open its details.
+Leave the Variable Name at the top blank.
+Name is whatever you like, e.g. HQ, Base.
+Type: Infantry
+Side is whatever side the players are, e.g. BLUFOR, OPFOR.
+Show to: Everyone or The side and its allies (for TvT scenarios)
+Notification: Enabled
+You can set up multiple respawn positions, either in the Editor or via the Zeus interface.
+Every respawn needs its own UNIQUE (!) Name or Variable Name.
+If you add a respawn position via scripting, e.g. in a unit's Init field, the Variable Name is
+respawn_<side>_<name>, e.g. respawn_west_FOB. Respawn scripts (using the function) don't work together with respawn modules!
+
+### Optional: Cover Map
+The Cover Map module places an overlay on the map that darkens everything outside of the
+module's area. This is useful to define the mission's AO. It is recommended to set the
+boundaries generously, e.g. don't have the boundary begin just 1 km away from an objective.
+## Reserve area
+Establish a Zeus reserve area away from the AO. Copy all player vehicles (minus any
+scripted respawn points) and supply boxes, and paste them into the reserve area. Why
+should you do that? To quote MadLetter's wisdom on player assets:
+
+“ARMA Rule #1: Even if you have something that can respawn, you still place extra copies
+because at some point the respawn script may fuck up and end in an explosive loop and
+then you are fucked. Unless you were smart and pre-un-fucked yourself by placing extra
+copies.”
+
+
